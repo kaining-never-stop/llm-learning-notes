@@ -2,7 +2,7 @@
 
 > 关键词：SFT、Knowledge Distillation、Sequence-level KD、On-Policy Distillation、GKD、OPSD、Distribution Mismatch、Forward KL、Reverse KL、Rollout
 
-我最开始理解 On-Policy Distillation（OPD）时，容易把它概括成“把 SFT 的独热标签换成 Teacher 的软标签”。这个说法只解释了监督信号，没有解释训练数据从哪里来。
+本文从一个常见的简化理解开始：把 On-Policy Distillation（OPD）概括成“把 SFT 的独热标签换成 Teacher 的软标签”。这个说法只解释了监督信号，没有解释训练数据从哪里来。
 
 对自回归模型来说，真正需要同时看的有两件事：
 
@@ -11,7 +11,7 @@
 
 OPD 的关键变化首先发生在第一项：Student 先生成自己的回答，Teacher 再沿着 Student 实际走过的 Prefix 提供 Token-level 分布。它训练的正是 Student 推理时容易访问到的状态，而不是一条提前准备好的标准轨迹。
 
-> **先说我的结论：** OPD 可以理解成“Teacher 信号 + Student 状态分布”。Teacher 决定每个状态应该往哪里修，Student Rollout 决定哪些状态值得被修。前者提供稠密监督，后者缩小训练与推理之间的状态分布偏移。
+> **先说结论：** OPD 可以理解成“Teacher 信号 + Student 状态分布”。Teacher 决定每个状态应该往哪里修，Student Rollout 决定哪些状态值得被修。前者提供稠密监督，后者缩小训练与推理之间的状态分布偏移。
 
 ---
 
@@ -52,7 +52,7 @@ $\theta$ 是 Student 的可训练参数，$\mathcal V$ 是词表，Policy 会为
 
 第二，DPO 是偏好优化方法，训练数据通常是 `chosen/rejected` Pair。它不属于上面按 Teacher Logits 进行分类的 Knowledge Distillation。
 
-我觉得最实用的记法是：
+可以用下面这个记法快速区分：
 
 $$
 \boxed{\text{训练轨迹由谁产生}+\text{每个状态用什么信号监督}}
@@ -235,7 +235,7 @@ Student 产生实际会访问的 Prefix
 
 ### 4. “On-policy”说的是数据，不是梯度估计
 
-这是我觉得最需要分清的一点。
+这里我认为最需要分清的是：On-policy 描述训练状态的来源，不代表必须使用策略梯度。
 
 在 OPD 中，On-policy 表示：
 
@@ -385,7 +385,7 @@ $$
 
 有界并不意味着训练一定更好，但它能降低极端 Token 对单个 Batch 的支配程度。GKD 论文将 JSD 作为 Forward KL 与 Reverse KL 之间的可调选择。
 
-### 4. 我的选择原则
+### 4. Divergence 的选择原则
 
 | Divergence | 主要行为 | 适合关注 | 主要风险 |
 | --- | --- | --- | --- |
@@ -634,7 +634,7 @@ Full-vocab KL 要求 Teacher 和 Student 的词表维度一一对应。因此最
 
 ### 1. 三种方法分别在改什么
 
-| 方法 | 训练状态 | 更新信号 | 我的理解 |
+| 方法 | 训练状态 | 更新信号 | 直观理解 |
 | --- | --- | --- | --- |
 | SFT | 固定示范 Prefix | 正确 Token | 把模型拉向外部示范路径 |
 | RL | Student Rollout | Reward / Advantage | 把概率质量移向高 Reward 轨迹 |
@@ -684,7 +684,7 @@ OPD 为每个 Token 提供稠密分布信号，确实比单个 Outcome Reward �
 - Process Reward 尝试在中间步骤上提供更接近任务结果的监督；
 - OPD 与 RL 可以组合，让 Teacher Distribution 负责局部引导，Reward 负责最终目标。
 
-我更愿意把它理解成一个信号三角：
+这里我主要是觉得，可以把它理解成一个信号三角：
 
 $$
 \boxed{
