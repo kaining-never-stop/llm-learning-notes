@@ -6,7 +6,15 @@
 
 - [LLM 学习笔记](https://kaining-never-stop.github.io/llm-learning-notes/)
 
-## 从数学讲清后训练
+## 从数学讲清 LLM
+
+- [为什么 MLA 用不了传统 RoPE？](https://kaining-never-stop.github.io/llm-learning-notes/post-training/mla-decoupled-rope/)
+
+  从 KV Cache、低秩压缩和矩阵吸收开始，推导传统 RoPE 为什么让 absorbed query 依赖历史位置，以及解耦 RoPE 如何保留高效 Decode。
+
+- [从固定示范到学生自身轨迹：理解 SFT 与 On-Policy Distillation](https://kaining-never-stop.github.io/llm-learning-notes/post-training/on-policy-distillation/)
+
+  从 Prefix 来源与监督目标两个维度拆开 SFT、KD、GKD 和 OPSD，并补齐 KL 方向、Rollout Freshness 与 Full-vocab Distillation 的工程实现。
 
 - [在分布视角下理解语言模型后训练](https://kaining-never-stop.github.io/llm-learning-notes/post-training/distributional-view/)
 

@@ -5,13 +5,33 @@ hide:
 
 <div class="landing-page-marker" aria-hidden="true"></div>
 
-# 从数学讲清后训练
+# 从数学讲清 LLM
 
-这个分类从目标函数、概率分布与优化过程出发，重点回答后训练算法中的公式为什么成立，以及这些公式最终如何改变模型的生成分布。
+这个分类从模型结构、矩阵变换、概率分布与优化过程出发，重点回答 LLM 中的公式为什么成立，以及它们最终如何改变计算与生成行为。
 
 [← 返回全部分类](index.md)
 
 <div class="directory-list">
+  <article class="directory-item">
+    <div class="directory-item__meta">
+      <time datetime="2026-07-28">2026.07.28</time>
+      <span>模型结构</span>
+    </div>
+    <h2><a href="../../post-training/mla-decoupled-rope/">为什么 MLA 用不了传统 RoPE？</a></h2>
+    <p>从 KV Cache、低秩压缩与矩阵吸收出发，推导传统 RoPE 为什么破坏高效 Decode，以及解耦 RoPE 如何保留位置能力。</p>
+    <a href="../../post-training/mla-decoupled-rope/">阅读文章 →</a>
+  </article>
+
+  <article class="directory-item">
+    <div class="directory-item__meta">
+      <time datetime="2026-07-28">2026.07.28</time>
+      <span>On-Policy Distillation</span>
+    </div>
+    <h2><a href="../../post-training/on-policy-distillation/">从固定示范到学生自身轨迹：理解 SFT 与 On-Policy Distillation</a></h2>
+    <p>从 Prefix 来源与监督目标两个维度拆开 SFT、KD、GKD 与 OPSD，并补齐 KL 方向和训练系统实现。</p>
+    <a href="../../post-training/on-policy-distillation/">阅读文章 →</a>
+  </article>
+
   <article class="directory-item">
     <div class="directory-item__meta">
       <time datetime="2026-07-14">2026.07.14</time>

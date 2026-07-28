@@ -49,8 +49,10 @@ nav:
   - 简介: index.md
   - 分类:
       - 分类总览: categories/index.md
-      - 从数学讲清后训练:
+      - 从数学讲清 LLM:
           - 分类目录: categories/math-post-training.md
+          - 为什么 MLA 用不了传统 RoPE: post-training/mla-decoupled-rope.md
+          - 从固定示范到学生自身轨迹: post-training/on-policy-distillation.md
           - 在分布视角下理解后训练: post-training/distributional-view.md
           - DPO 为什么隐含 KL 约束: post-training/dpo-implicit-kl.md
       - 后训练基础:

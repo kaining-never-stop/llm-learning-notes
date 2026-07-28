@@ -11,9 +11,9 @@ hide:
 
 <div class="category-directory">
   <a class="category-directory__card" href="math-post-training/">
-    <span class="category-directory__count">2 篇</span>
-    <strong>从数学讲清后训练</strong>
-    <span>从目标函数、概率分布与优化过程出发，理解后训练算法为什么成立。</span>
+    <span class="category-directory__count">4 篇</span>
+    <strong>从数学讲清 LLM</strong>
+    <span>从模型结构、矩阵变换、概率分布与优化过程出发，理解公式为什么成立。</span>
     <em>进入分类目录 →</em>
   </a>
 
