@@ -24,6 +24,12 @@
 
   从一次手推过程出发，完整推导 KL-Regularized RL、最优策略、同一 Prompt 下共享的 $Z(x)$，以及 DPO Loss 中隐含的 KL 结构。文章附有三页原始手稿。
 
+## 前沿论文翻译及解读
+
+- [VPR：面向智能体推理的可验证过程奖励](https://kaining-never-stop.github.io/llm-learning-notes/frontier-papers/vpr/)
+
+  完整翻译论文正文与附录，并逐段解释 Oracle、Turn-level Reward、信用分配与验证器质量。文章附有一页命题 1 手稿。
+
 ## 后训练基础
 
 - [PyTorch 训练底层与 CausalLM 手撕](https://kaining-never-stop.github.io/llm-learning-notes/post-training-basics/pytorch-training-causallm/)

@@ -12,6 +12,16 @@ hide:
 <div class="directory-list">
   <article class="directory-item">
     <div class="directory-item__meta">
+      <time datetime="2026-07-30">2026.07.30</time>
+      <span>前沿论文翻译及解读</span>
+    </div>
+    <h2><a href="../frontier-papers/vpr/">VPR：面向智能体推理的可验证过程奖励</a></h2>
+    <p>完整翻译论文正文与附录，并逐段解释稠密可验证奖励如何改善长时域信用分配。</p>
+    <a href="../frontier-papers/vpr/">直接阅读 →</a>
+  </article>
+
+  <article class="directory-item">
+    <div class="directory-item__meta">
       <time datetime="2026-07-28">2026.07.28</time>
       <span>从数学讲清 LLM</span>
     </div>

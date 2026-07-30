@@ -48,6 +48,16 @@ hide:
 <div class="updates-list">
   <article class="latest-note-card">
     <div class="latest-note-card__meta">
+      <time datetime="2026-07-30">2026.07.30</time>
+      <span>前沿论文翻译及解读</span>
+    </div>
+    <h3><a href="frontier-papers/vpr/">VPR：面向智能体推理的可验证过程奖励</a></h3>
+    <p>完整翻译 VPR 论文，并逐段梳理可验证过程奖励、信用分配和 Oracle 质量之间的关系。</p>
+    <a class="latest-note-card__link" href="frontier-papers/vpr/">直接阅读 →</a>
+  </article>
+
+  <article class="latest-note-card">
+    <div class="latest-note-card__meta">
       <time datetime="2026-07-28">2026.07.28</time>
       <span>从数学讲清 LLM</span>
     </div>

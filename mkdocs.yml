@@ -55,6 +55,9 @@ nav:
           - 从固定示范到学生自身轨迹: post-training/on-policy-distillation.md
           - 在分布视角下理解后训练: post-training/distributional-view.md
           - DPO 为什么隐含 KL 约束: post-training/dpo-implicit-kl.md
+      - 前沿论文翻译及解读:
+          - 分类目录: categories/frontier-paper-reading.md
+          - VPR: frontier-papers/vpr.md
       - 后训练基础:
           - 分类目录: categories/post-training-basics.md
           - PyTorch 训练底层与 CausalLM 手撕: post-training-basics/pytorch-training-causallm.md
