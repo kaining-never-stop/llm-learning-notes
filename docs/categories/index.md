@@ -17,6 +17,13 @@ hide:
     <em>进入分类目录 →</em>
   </a>
 
+  <a class="category-directory__card" href="frontier-paper-reading/">
+    <span class="category-directory__count">1 篇</span>
+    <strong>前沿论文翻译及解读</strong>
+    <span>保留论文原始逻辑，并逐段补充术语、公式与关键论证的中文解读。</span>
+    <em>进入分类目录 →</em>
+  </a>
+
   <a class="category-directory__card" href="post-training-basics/">
     <span class="category-directory__count">1 篇</span>
     <strong>后训练基础</strong>
